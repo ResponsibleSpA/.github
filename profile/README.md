@@ -1,45 +1,24 @@
 # Responsible SpA - S.B.
 
-### Tecnologia e collaborazione al servizio della salute.
+## Responsible Research Hospital
 
-**Responsible SpA – Società Benefit** è la realtà del [Responsible Research Hospital](https://www.responsible.hospital/), a Campobasso.
+**Persone che si curano di te.**
 
-Questo spazio riunisce progetti, specifiche e strumenti per contribuire all’innovazione digitale in sanità. Un luogo di incontro tra competenze cliniche, organizzative e tecnologiche, aperto al confronto con sviluppatori, aziende e istituzioni.
+Il **Responsible Research Hospital** è un ospedale con sede a **Campobasso**, in Molise, che accoglie pazienti dal territorio regionale e nazionale. Unisce specializzazione medica, ricerca e formazione con l’obiettivo di offrire percorsi di cura personalizzati e attenti ai bisogni della persona.
 
-## Perché siamo su GitHub
+## La persona al centro
 
-Crediamo che condividere conoscenze e lavorare insieme aiuti a costruire soluzioni migliori. Vogliamo usare questo spazio per rendere comprensibili le scelte, discutere i problemi e trasformare le idee in progetti utili.
+Prendersi cura significa ascoltare, accogliere e accompagnare. La nostra idea di sanità mette al centro il paziente e la relazione con i professionisti che lo seguono, valorizzando il dialogo e la condivisione del percorso di cura.
 
-Il punto di partenza sono le esigenze delle persone: pazienti, caregiver e professionisti che ogni giorno fanno funzionare i servizi sanitari.
+Competenza clinica e attenzione umana sono parte dello stesso impegno: contribuire alla salute e alla qualità della vita delle persone.
 
-## Su cosa vogliamo lavorare
+## Ricerca, formazione e innovazione
 
-- **Interoperabilità:** facilitare il dialogo tra sistemi, applicazioni e organizzazioni.
-- **Servizi digitali:** semplificare l’accesso e l’esperienza di utilizzo dei servizi sanitari.
-- **Processi e automazione:** ridurre attività ripetitive e migliorare i flussi di lavoro.
-- **Specifiche condivise:** definire insieme requisiti, comportamenti e modalità di integrazione.
-- **Riuso:** valorizzare strumenti e conoscenze che possano essere utili anche in altri contesti.
-
-## Come vogliamo costruire
-
-Partire dai bisogni reali, documentare le decisioni e migliorare attraverso il confronto. Una prima proposta serve ad avviare la discussione: il contributo di chi sviluppa, integra e utilizza una soluzione aiuta a farla crescere.
-
-Promuoviamo un approccio aperto alla collaborazione e al riuso, con attenzione alla qualità del software, all’accessibilità, alla sicurezza e alla protezione dei dati.
-
-## Partecipa
-
-Per contribuire, parti dal README del progetto che ti interessa:
-
-- apri una **issue** per segnalare un problema, porre una domanda o proporre un miglioramento;
-- partecipa alle discussioni sui requisiti e sulle scelte progettuali;
-- proponi una **pull request** per migliorare codice, specifiche o documentazione.
-
-Ogni repository descrive il proprio ambito, lo stato del progetto, le modalità di contribuzione e le condizioni di licenza applicabili.
-
-Anche una domanda chiara, un caso d’uso concreto o una correzione alla documentazione sono contributi preziosi.
+Ricerca, innovazione, formazione e specializzazione guidano la visione del Responsible Research Hospital. L’incontro tra professionisti, pazienti e istituzioni è alla base di un percorso che vuole far crescere la qualità delle cure e generare valore per il territorio.
 
 ---
 
-[Responsible Research Hospital](https://www.responsible.hospital/) · Campobasso, Italia
+**Responsible SpA – Società Benefit a Socio Unico**  
+Largo Agostino Gemelli, 1 · 86100 Campobasso, Italia
 
-**Costruiamo insieme strumenti utili a chi cura e a chi si affida alle cure.**
+[Sito ufficiale](https://www.responsible.hospital/) · [Informazioni e prenotazioni](https://www.responsible.hospital/come-prenotare/)
